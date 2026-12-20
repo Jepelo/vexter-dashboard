@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-19T09:53:27.856194Z",
+  "generert": "2026-12-20T09:56:50.463669Z",
   "kunder": [
     {
       "Allowance": null,
@@ -14618,7 +14618,7 @@
       "InvoiceNo": 10872,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-10T04:09:19.8427768Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:05.0027389Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -15982,7 +15982,7 @@
       "InvoiceNo": 10680,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-16T05:17:59.8837800Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:06.5840121Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -24972,7 +24972,7 @@
       "InvoiceNo": 10781,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-16T05:17:59.8013138Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:06.6567529Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": 265751594,
@@ -25964,7 +25964,7 @@
       "InvoiceNo": 10764,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-16T05:17:59.9113806Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:06.5577014Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -30514,6 +30514,68 @@
       "VoucherType": "OutgoingInvoice"
     },
     {
+      "Balance": 3750.0,
+      "BalanceLastChangedDateTimeOffset": "2026-12-20T04:14:08.7177150Z",
+      "BrandingThemeCode": "1",
+      "BrandingThemeId": 8912895,
+      "Cid": "10101108982",
+      "ContractNo": null,
+      "CreatedDateTimeOffset": "2026-12-20T04:13:09.7159147Z",
+      "CurrencyCode": "NOK",
+      "CurrencyExchangeRate": 1.0,
+      "CustomerId": 182797034,
+      "CustomerNo": 10101,
+      "CustomerReference": "Mikael Bergqvist",
+      "CustomerReferenceContactPersonId": 109310064,
+      "CustomMatchingReference": null,
+      "DeliveryAddress1": "v/ Collektivet AS c/o Construction City AS Standardveien 1",
+      "DeliveryAddress2": null,
+      "DeliveryAddressCity": "Oslo",
+      "DeliveryAddressCountryCode": "NO",
+      "DeliveryAddressZipCode": "0581",
+      "DeliveryDate": "2026-05-20",
+      "DeliveryTerm": null,
+      "DeliveryTermId": null,
+      "DepartmentCode": null,
+      "DepartmentId": null,
+      "Dim1Code": null,
+      "Dim1Id": null,
+      "Dim2Code": null,
+      "Dim2Id": null,
+      "Dim3Code": null,
+      "Dim3Id": null,
+      "DueDate": "2026-12-30",
+      "ExternalImportReference": null,
+      "Id": "aec63981-3470-4289-b1cc-53cb02f609a3",
+      "ImportedOrderNo": null,
+      "InvoiceDeliveryType": "EHF",
+      "InvoiceNo": 10898,
+      "IsCreatedByCurrentIntegration": false,
+      "IsReversed": false,
+      "LastChangedDateTimeOffset": "2026-12-20T04:14:24.9126458Z",
+      "LocationCode": null,
+      "LocationId": null,
+      "MatchId": null,
+      "NetAmount": 3000.0,
+      "NetPostedAmount": 3000.0,
+      "OrderDate": "2026-12-20",
+      "OrderNo": 927,
+      "PaymentTerm": 10,
+      "PaymentTermId": 24456002,
+      "ProjectCode": null,
+      "ProjectId": null,
+      "PurchaseOrderReference": null,
+      "RelatedInvoiceNo": null,
+      "SellersReferenceEmployeeId": 154076063,
+      "SellersReferenceEmployeeNo": 2,
+      "SentDateTimeOffset": "2026-12-20T04:13:14.4411781Z",
+      "TotalAmount": 3750.0,
+      "TotalPostedAmount": 3750.0,
+      "VoucherDate": "2026-12-20",
+      "VoucherNo": 3163,
+      "VoucherType": "OutgoingInvoice"
+    },
+    {
       "Balance": 0.0,
       "BalanceLastChangedDateTimeOffset": "2026-10-09T13:58:43.3664708Z",
       "BrandingThemeCode": "1",
@@ -31854,7 +31916,7 @@
       "InvoiceNo": 10848,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-16T05:17:59.7919580Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:06.5526382Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -37124,7 +37186,7 @@
       "InvoiceNo": 10828,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-16T05:17:59.8423924Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:06.5289392Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -50702,7 +50764,7 @@
       "InvoiceNo": 10818,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-16T05:17:59.8113531Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:06.6310025Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -61242,7 +61304,7 @@
       "InvoiceNo": 10865,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-06T04:09:41.1071424Z",
+      "LastChangedDateTimeOffset": "2026-12-20T05:18:05.0027389Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -65811,7 +65873,7 @@
       "sisteBeloep": 25000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 9,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "TCT Norge AS": {
       "mrr": 4990,
@@ -65819,7 +65881,7 @@
       "sisteBeloep": 4990,
       "sisteFaktura": "2026-12-01",
       "antallFakturaer": 24,
-      "dagsSiden": 18
+      "dagsSiden": 19
     },
     "AVONOVA SOLUTIONS AS": {
       "mrr": 3000,
@@ -65827,7 +65889,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 11,
-      "dagsSiden": 0
+      "dagsSiden": 1
     },
     "Nki Kompetanse AS": {
       "mrr": 20000,
@@ -65835,7 +65897,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-24",
       "antallFakturaer": 11,
-      "dagsSiden": 25
+      "dagsSiden": 26
     },
     "FORENOM AS": {
       "mrr": 20000,
@@ -65843,7 +65905,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-26",
       "antallFakturaer": 14,
-      "dagsSiden": 23
+      "dagsSiden": 24
     },
     "Arribatec Cloud AS": {
       "mrr": 5000,
@@ -65851,7 +65913,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-22",
       "antallFakturaer": 3,
-      "dagsSiden": 27
+      "dagsSiden": 28
     },
     "My Profil AS": {
       "mrr": 2000,
@@ -65859,7 +65921,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 16,
-      "dagsSiden": 0
+      "dagsSiden": 1
     },
     "Idkollen i Sverige AB": {
       "mrr": 2000,
@@ -65867,7 +65929,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 10,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
     "Jobzone Larvik": {
       "mrr": 5000,
@@ -65875,7 +65937,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-05",
       "antallFakturaer": 4,
-      "dagsSiden": 14
+      "dagsSiden": 15
     },
     "Føyen Digital AS": {
       "mrr": 1990,
@@ -65883,7 +65945,7 @@
       "sisteBeloep": 1990,
       "sisteFaktura": "2026-12-03",
       "antallFakturaer": 22,
-      "dagsSiden": 16
+      "dagsSiden": 17
     },
     "Caspeco Norge AS": {
       "mrr": 5000,
@@ -65891,7 +65953,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-01",
       "antallFakturaer": 6,
-      "dagsSiden": 18
+      "dagsSiden": 19
     },
     "PILAR PERSONELL AS": {
       "mrr": 5000,
@@ -65899,7 +65961,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-11",
       "antallFakturaer": 10,
-      "dagsSiden": 8
+      "dagsSiden": 9
     },
     "SILDRE AS": {
       "mrr": 5000,
@@ -65907,7 +65969,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-04",
       "antallFakturaer": 13,
-      "dagsSiden": 15
+      "dagsSiden": 16
     },
     "Aurskog Bygg & Renhold AS": {
       "mrr": 1950,
@@ -65915,7 +65977,7 @@
       "sisteBeloep": 1950,
       "sisteFaktura": "2026-12-06",
       "antallFakturaer": 14,
-      "dagsSiden": 13
+      "dagsSiden": 14
     },
     "SVENN AS": {
       "mrr": 20000,
@@ -65923,7 +65985,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 12,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
     "KPE Talent As": {
       "mrr": 7500,
@@ -65931,7 +65993,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 27,
-      "dagsSiden": 0
+      "dagsSiden": 1
     },
     "Evolve Communication AS": {
       "mrr": 7500,
@@ -65939,7 +66001,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-09",
       "antallFakturaer": 2,
-      "dagsSiden": 10
+      "dagsSiden": 11
     },
     "IE Forvaltning AS": {
       "mrr": 5000,
@@ -65947,7 +66009,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 8,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "Lås1 Sikkerhet AS": {
       "mrr": 2000,
@@ -65955,15 +66017,15 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-12",
       "antallFakturaer": 10,
-      "dagsSiden": 7
+      "dagsSiden": 8
     },
     "Aimz AS": {
       "mrr": 3000,
       "frekvens": "monthly",
       "sisteBeloep": 3000,
-      "sisteFaktura": "2026-11-20",
-      "antallFakturaer": 7,
-      "dagsSiden": 29
+      "sisteFaktura": "2026-12-20",
+      "antallFakturaer": 8,
+      "dagsSiden": 0
     },
     "Zinatra AS": {
       "mrr": 3000,
@@ -65971,7 +66033,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-12-08",
       "antallFakturaer": 8,
-      "dagsSiden": 11
+      "dagsSiden": 12
     },
     "Glåmdal Personal Partner AS": {
       "mrr": 5000,
@@ -65979,7 +66041,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-07",
       "antallFakturaer": 15,
-      "dagsSiden": 12
+      "dagsSiden": 13
     },
     "Neurostrike AS": {
       "mrr": 5000,
@@ -65987,7 +66049,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 2,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
     "Rupanicom AS": {
       "mrr": 2000,
@@ -65995,7 +66057,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 11,
-      "dagsSiden": 2
+      "dagsSiden": 3
     },
     "Workmove Group AS": {
       "mrr": 1003,
@@ -66003,7 +66065,7 @@
       "sisteBeloep": 3010,
       "sisteFaktura": "2026-10-19",
       "antallFakturaer": 6,
-      "dagsSiden": 61
+      "dagsSiden": 62
     },
     "Trodal AS": {
       "mrr": 3000,
@@ -66011,7 +66073,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-11-26",
       "antallFakturaer": 8,
-      "dagsSiden": 23
+      "dagsSiden": 24
     },
     "Nova Spektrum AS": {
       "mrr": 20000,
@@ -66019,7 +66081,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-10",
       "antallFakturaer": 9,
-      "dagsSiden": 9
+      "dagsSiden": 10
     },
     "Thermax AS": {
       "mrr": 20000,
@@ -66027,7 +66089,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-07",
       "antallFakturaer": 3,
-      "dagsSiden": 12
+      "dagsSiden": 13
     },
     "Sperton Norway AS": {
       "mrr": 7000,
@@ -66035,7 +66097,7 @@
       "sisteBeloep": 7000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 8,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "Holmen Hockey": {
       "mrr": 3500,
@@ -66043,7 +66105,7 @@
       "sisteBeloep": 3500,
       "sisteFaktura": "2026-11-28",
       "antallFakturaer": 8,
-      "dagsSiden": 21
+      "dagsSiden": 22
     },
     "VERJI TECH AS": {
       "mrr": 5000,
@@ -66051,7 +66113,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-13",
       "antallFakturaer": 8,
-      "dagsSiden": 6
+      "dagsSiden": 7
     },
     "Hesby Kompetanse AS": {
       "mrr": 8000,
@@ -66059,7 +66121,7 @@
       "sisteBeloep": 8000,
       "sisteFaktura": "2026-11-21",
       "antallFakturaer": 3,
-      "dagsSiden": 28
+      "dagsSiden": 29
     },
     "Mobit Norge AS": {
       "mrr": 18000,
@@ -66067,7 +66129,7 @@
       "sisteBeloep": 18000,
       "sisteFaktura": "2026-11-22",
       "antallFakturaer": 3,
-      "dagsSiden": 27
+      "dagsSiden": 28
     },
     "Skilt & Reklame, UTD": {
       "mrr": 5000,
@@ -66075,7 +66137,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 4,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
     "PROPOS AS": {
       "mrr": 3000,
@@ -66083,7 +66145,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-10-27",
       "antallFakturaer": 11,
-      "dagsSiden": 53
+      "dagsSiden": 54
     },
     "Nimbus Innregulering AS": {
       "mrr": 4500,
@@ -66091,7 +66153,7 @@
       "sisteBeloep": 4500,
       "sisteFaktura": "2026-12-06",
       "antallFakturaer": 3,
-      "dagsSiden": 13
+      "dagsSiden": 14
     },
     "Personal Team Bodø AS (Jobzone Bodø)": {
       "mrr": 5000,
@@ -66099,7 +66161,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-16",
       "antallFakturaer": 2,
-      "dagsSiden": 3
+      "dagsSiden": 4
     },
     "FORTYTWO TECHNOLOGIES AS": {
       "mrr": 2000,
@@ -66107,7 +66169,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-11-25",
       "antallFakturaer": 10,
-      "dagsSiden": 24
+      "dagsSiden": 25
     },
     "GODIK AS": {
       "mrr": 2000,
@@ -66115,7 +66177,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-13",
       "antallFakturaer": 14,
-      "dagsSiden": 6
+      "dagsSiden": 7
     },
     "GROSSMAN AS": {
       "mrr": 3000,
@@ -66123,7 +66185,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-11-23",
       "antallFakturaer": 10,
-      "dagsSiden": 26
+      "dagsSiden": 27
     },
     "Nora Marketing AS": {
       "mrr": 3000,
@@ -66131,7 +66193,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-12-16",
       "antallFakturaer": 9,
-      "dagsSiden": 3
+      "dagsSiden": 4
     },
     "Hankø Hotell & SPA AS": {
       "mrr": 5000,
@@ -66139,7 +66201,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-12",
       "antallFakturaer": 2,
-      "dagsSiden": 7
+      "dagsSiden": 8
     },
     "ABSEC AS": {
       "mrr": 5000,
@@ -66147,7 +66209,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 10,
-      "dagsSiden": 0
+      "dagsSiden": 1
     },
     "Nell Renhold AS": {
       "mrr": 2100,
@@ -66155,7 +66217,7 @@
       "sisteBeloep": 2100,
       "sisteFaktura": "2026-11-21",
       "antallFakturaer": 13,
-      "dagsSiden": 28
+      "dagsSiden": 29
     },
     "SCALIGN AS": {
       "mrr": 2170,
@@ -66163,7 +66225,7 @@
       "sisteBeloep": 2170,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 9,
-      "dagsSiden": 2
+      "dagsSiden": 3
     },
     "APCOA NORWAY AS": {
       "mrr": 5000,
@@ -66171,7 +66233,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 4,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "Gasta Design & Kommunikasjon AS": {
       "mrr": 7500,
@@ -66179,7 +66241,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-03",
       "antallFakturaer": 2,
-      "dagsSiden": 16
+      "dagsSiden": 17
     },
     "Jobzone Trondheim": {
       "mrr": 15000,
@@ -66187,7 +66249,7 @@
       "sisteBeloep": 15000,
       "sisteFaktura": "2026-12-15",
       "antallFakturaer": 4,
-      "dagsSiden": 4
+      "dagsSiden": 5
     },
     "Polyfemos AS": {
       "mrr": 5000,
@@ -66195,7 +66257,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-01",
       "antallFakturaer": 6,
-      "dagsSiden": 18
+      "dagsSiden": 19
     },
     "Naprapatkontoret AS": {
       "mrr": 6375,
@@ -66203,7 +66265,7 @@
       "sisteBeloep": 6375,
       "sisteFaktura": "2026-12-03",
       "antallFakturaer": 2,
-      "dagsSiden": 16
+      "dagsSiden": 17
     },
     "Andiamo Sports AS": {
       "mrr": 5000,
@@ -66211,7 +66273,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-26",
       "antallFakturaer": 4,
-      "dagsSiden": 23
+      "dagsSiden": 24
     },
     "SERVICEALLIANSEN NORGE AS": {
       "mrr": 20000,
@@ -66219,7 +66281,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 2,
-      "dagsSiden": 2
+      "dagsSiden": 3
     },
     "Semway Norge AS": {
       "mrr": 5001,
@@ -66227,7 +66289,7 @@
       "sisteBeloep": 5001,
       "sisteFaktura": "2026-10-31",
       "antallFakturaer": 6,
-      "dagsSiden": 49
+      "dagsSiden": 50
     },
     "Konversai AS": {
       "mrr": 10500,
@@ -66235,7 +66297,7 @@
       "sisteBeloep": 10500,
       "sisteFaktura": "2026-11-24",
       "antallFakturaer": 3,
-      "dagsSiden": 25
+      "dagsSiden": 26
     },
     "Ownersroom AS": {
       "mrr": 1950,
@@ -66243,7 +66305,7 @@
       "sisteBeloep": 23400,
       "sisteFaktura": "2026-01-21",
       "antallFakturaer": 2,
-      "dagsSiden": 332
+      "dagsSiden": 333
     },
     "PREIKESTOLEN BASECAMP": {
       "mrr": 7500,
@@ -66251,7 +66313,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-04",
       "antallFakturaer": 2,
-      "dagsSiden": 15
+      "dagsSiden": 16
     },
     "Quantified Strategies AS": {
       "mrr": 5000,
@@ -66259,7 +66321,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-21",
       "antallFakturaer": 3,
-      "dagsSiden": 28
+      "dagsSiden": 29
     },
     "Stella IT AS": {
       "mrr": 4000,
@@ -66267,7 +66329,7 @@
       "sisteBeloep": 4000,
       "sisteFaktura": "2026-12-11",
       "antallFakturaer": 8,
-      "dagsSiden": 8
+      "dagsSiden": 9
     },
     "Braathen & Partners AS": {
       "mrr": 7500,
@@ -66275,7 +66337,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-10",
       "antallFakturaer": 2,
-      "dagsSiden": 9
+      "dagsSiden": 10
     },
     "Kingo Ai AS": {
       "mrr": 7500,
@@ -66283,7 +66345,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-13",
       "antallFakturaer": 2,
-      "dagsSiden": 6
+      "dagsSiden": 7
     },
     "Mesh Oslo AS": {
       "mrr": 5000,
@@ -66291,7 +66353,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-28",
       "antallFakturaer": 4,
-      "dagsSiden": 21
+      "dagsSiden": 22
     },
     "ASVO-Kongsberg AS": {
       "mrr": 5000,
@@ -66299,7 +66361,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-10",
       "antallFakturaer": 4,
-      "dagsSiden": 9
+      "dagsSiden": 10
     },
     "Nimbus Direct AS": {
       "mrr": 8000,
@@ -66307,7 +66369,7 @@
       "sisteBeloep": 8000,
       "sisteFaktura": "2026-10-29",
       "antallFakturaer": 7,
-      "dagsSiden": 51
+      "dagsSiden": 52
     },
     "Oda Norway AS": {
       "mrr": 20000,
@@ -66315,7 +66377,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-18",
       "antallFakturaer": 1,
-      "dagsSiden": 1
+      "dagsSiden": 2
     },
     "COHERENT AS": {
       "mrr": 6375,
@@ -66323,7 +66385,7 @@
       "sisteBeloep": 6375,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 3,
-      "dagsSiden": 0
+      "dagsSiden": 1
     },
     "Rogaland Bemanning AS (Jobzone Stavanger)": {
       "mrr": 5000,
@@ -66331,7 +66393,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-18",
       "antallFakturaer": 1,
-      "dagsSiden": 1
+      "dagsSiden": 2
     },
     "Coretrek AS": {
       "mrr": 5000,
@@ -66339,7 +66401,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 9,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
     "Kitch'n AS": {
       "mrr": 7500,
@@ -66347,7 +66409,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-14",
       "antallFakturaer": 3,
-      "dagsSiden": 5
+      "dagsSiden": 6
     },
     "Servicealliansen AS": {
       "mrr": 20000,
@@ -66355,7 +66417,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-17",
       "antallFakturaer": 1,
-      "dagsSiden": 32
+      "dagsSiden": 33
     },
     "BEDRE RESULTATER AS": {
       "mrr": 5000,
@@ -66363,7 +66425,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 4,
-      "dagsSiden": 2
+      "dagsSiden": 3
     },
     "Aprila Bank ASA": {
       "mrr": 15000,
@@ -66371,7 +66433,7 @@
       "sisteBeloep": 15000,
       "sisteFaktura": "2026-11-25",
       "antallFakturaer": 1,
-      "dagsSiden": 24
+      "dagsSiden": 25
     },
     "Aviga AS": {
       "mrr": 7500,
@@ -66379,7 +66441,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-11-12",
       "antallFakturaer": 1,
-      "dagsSiden": 37
+      "dagsSiden": 38
     }
   },
   "gjentagendeOrdre": [
