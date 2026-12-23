@@ -1,5 +1,5 @@
 {
-  "generert": "2026-12-22T11:02:10.613511Z",
+  "generert": "2026-12-23T11:12:53.132216Z",
   "kunder": [
     {
       "Allowance": null,
@@ -7742,7 +7742,7 @@
       "JobStop": false,
       "JobStopReason": null,
       "KeepUpdated": true,
-      "LastChangedDateTimeOffset": "2026-08-25T18:32:21.0589363Z",
+      "LastChangedDateTimeOffset": "2026-12-23T07:24:47.3933549Z",
       "LastName": null,
       "LegalName": "ANDIAMO SPORTS AS",
       "MailAddress": {
@@ -7755,7 +7755,7 @@
         "LastChangedDateTimeOffset": "2026-08-25T18:32:20.7151110Z",
         "ZipCode": "0275"
       },
-      "Name": "Andiamo Sports AS",
+      "Name": "ANDIAMO SPORTS AS",
       "NationalIdNumber": null,
       "NoticeOfDebtCollectionDeliveryType": null,
       "Number": 10112,
@@ -11208,7 +11208,7 @@
       "InvoiceNo": 10417,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9058864Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.5408054Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -12286,6 +12286,68 @@
       "VoucherType": "OutgoingCreditNote"
     },
     {
+      "Balance": 3750.0,
+      "BalanceLastChangedDateTimeOffset": "2026-12-23T04:08:42.7535072Z",
+      "BrandingThemeCode": "1",
+      "BrandingThemeId": 8912895,
+      "Cid": "10063109069",
+      "ContractNo": null,
+      "CreatedDateTimeOffset": "2026-12-23T04:08:32.3251419Z",
+      "CurrencyCode": "NOK",
+      "CurrencyExchangeRate": 1.0,
+      "CustomerId": 176307379,
+      "CustomerNo": 10063,
+      "CustomerReference": "Glenn Andersen",
+      "CustomerReferenceContactPersonId": 105229928,
+      "CustomMatchingReference": null,
+      "DeliveryAddress1": "Smidsrødveien 95",
+      "DeliveryAddress2": null,
+      "DeliveryAddressCity": "Nøtterøy",
+      "DeliveryAddressCountryCode": "NO",
+      "DeliveryAddressZipCode": "3120",
+      "DeliveryDate": "2026-02-28",
+      "DeliveryTerm": null,
+      "DeliveryTermId": null,
+      "DepartmentCode": null,
+      "DepartmentId": null,
+      "Dim1Code": null,
+      "Dim1Id": null,
+      "Dim2Code": null,
+      "Dim2Id": null,
+      "Dim3Code": null,
+      "Dim3Id": null,
+      "DueDate": "2027-01-02",
+      "ExternalImportReference": null,
+      "Id": "25b35f46-3deb-4a63-a39d-0a0a486fd3cb",
+      "ImportedOrderNo": null,
+      "InvoiceDeliveryType": "EHF",
+      "InvoiceNo": 10906,
+      "IsCreatedByCurrentIntegration": false,
+      "IsReversed": false,
+      "LastChangedDateTimeOffset": "2026-12-23T04:08:45.4492148Z",
+      "LocationCode": null,
+      "LocationId": null,
+      "MatchId": null,
+      "NetAmount": 3000.0,
+      "NetPostedAmount": 3000.0,
+      "OrderDate": "2026-12-23",
+      "OrderNo": 934,
+      "PaymentTerm": 10,
+      "PaymentTermId": 24456002,
+      "ProjectCode": null,
+      "ProjectId": null,
+      "PurchaseOrderReference": null,
+      "RelatedInvoiceNo": null,
+      "SellersReferenceEmployeeId": 154076063,
+      "SellersReferenceEmployeeNo": 2,
+      "SentDateTimeOffset": "2026-12-23T04:08:35.7594887Z",
+      "TotalAmount": 3750.0,
+      "TotalPostedAmount": 3750.0,
+      "VoucherDate": "2026-12-23",
+      "VoucherNo": 3221,
+      "VoucherType": "OutgoingInvoice"
+    },
+    {
       "Balance": 0.0,
       "BalanceLastChangedDateTimeOffset": "2025-02-17T15:31:03.0887936Z",
       "BrandingThemeCode": "1",
@@ -12696,7 +12758,7 @@
       "InvoiceNo": 10492,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9221038Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.6330934Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -13068,7 +13130,7 @@
       "InvoiceNo": 10250,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9252206Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.6381021Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -15300,7 +15362,7 @@
       "InvoiceNo": 10336,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9757688Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.8068769Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -15672,7 +15734,7 @@
       "InvoiceNo": 10277,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9457955Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.6854483Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -15920,7 +15982,7 @@
       "InvoiceNo": 10625,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9088203Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.7309487Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -17656,7 +17718,7 @@
       "InvoiceNo": 10271,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9775172Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.8046215Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -18090,7 +18152,7 @@
       "InvoiceNo": 10491,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9425551Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.9132520Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -21462,8 +21524,8 @@
       "VoucherType": "OutgoingInvoice"
     },
     {
-      "Balance": 7968.75,
-      "BalanceLastChangedDateTimeOffset": "2026-12-03T04:08:49.5212990Z",
+      "Balance": 0.0,
+      "BalanceLastChangedDateTimeOffset": "2026-12-22T12:45:48.2531626Z",
       "BrandingThemeCode": "1",
       "BrandingThemeId": 8912895,
       "Cid": "10130108607",
@@ -21503,7 +21565,7 @@
       "LastChangedDateTimeOffset": "2026-12-21T05:17:58.1330653Z",
       "LocationCode": null,
       "LocationId": null,
-      "MatchId": null,
+      "MatchId": 270935260,
       "NetAmount": 6375.0,
       "NetPostedAmount": 6375.0,
       "OrderDate": "2026-12-03",
@@ -22182,7 +22244,7 @@
       "InvoiceNo": 10880,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-13T04:07:47.9874181Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:05.2074612Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -23670,7 +23732,7 @@
       "InvoiceNo": 10280,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:11.9606051Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:07.8579824Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -23856,7 +23918,7 @@
       "InvoiceNo": 10449,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1017431Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.1047833Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -25902,7 +25964,7 @@
       "InvoiceNo": 10342,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1353780Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.1712075Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -27266,7 +27328,7 @@
       "InvoiceNo": 10620,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1079848Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.1325082Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -29460,6 +29522,68 @@
       "VoucherType": "OutgoingInvoice"
     },
     {
+      "Balance": 13750.0,
+      "BalanceLastChangedDateTimeOffset": "2026-12-23T04:08:42.8243330Z",
+      "BrandingThemeCode": "1",
+      "BrandingThemeId": 8912895,
+      "Cid": "10122109050",
+      "ContractNo": null,
+      "CreatedDateTimeOffset": "2026-12-23T04:08:33.4891130Z",
+      "CurrencyCode": "NOK",
+      "CurrencyExchangeRate": 1.0,
+      "CustomerId": 192378079,
+      "CustomerNo": 10122,
+      "CustomerReference": "Terje Mass Andersen",
+      "CustomerReferenceContactPersonId": 114459122,
+      "CustomMatchingReference": null,
+      "DeliveryAddress1": "Torvstikkeren 20",
+      "DeliveryAddress2": null,
+      "DeliveryAddressCity": "Råde",
+      "DeliveryAddressCountryCode": "NO",
+      "DeliveryAddressZipCode": "1640",
+      "DeliveryDate": "2026-09-23",
+      "DeliveryTerm": null,
+      "DeliveryTermId": null,
+      "DepartmentCode": null,
+      "DepartmentId": null,
+      "Dim1Code": null,
+      "Dim1Id": null,
+      "Dim2Code": null,
+      "Dim2Id": null,
+      "Dim3Code": null,
+      "Dim3Id": null,
+      "DueDate": "2027-01-02",
+      "ExternalImportReference": null,
+      "Id": "dfcb1c63-45d8-4903-a4fb-504c5db25df7",
+      "ImportedOrderNo": null,
+      "InvoiceDeliveryType": "EHF",
+      "InvoiceNo": 10905,
+      "IsCreatedByCurrentIntegration": false,
+      "IsReversed": false,
+      "LastChangedDateTimeOffset": "2026-12-23T04:08:44.6324095Z",
+      "LocationCode": null,
+      "LocationId": null,
+      "MatchId": null,
+      "NetAmount": 11000.0,
+      "NetPostedAmount": 11000.0,
+      "OrderDate": "2026-12-23",
+      "OrderNo": 935,
+      "PaymentTerm": 10,
+      "PaymentTermId": 24456002,
+      "ProjectCode": null,
+      "ProjectId": null,
+      "PurchaseOrderReference": null,
+      "RelatedInvoiceNo": null,
+      "SellersReferenceEmployeeId": 154076063,
+      "SellersReferenceEmployeeNo": 2,
+      "SentDateTimeOffset": "2026-12-23T04:08:35.1828787Z",
+      "TotalAmount": 13750.0,
+      "TotalPostedAmount": 13750.0,
+      "VoucherDate": "2026-12-23",
+      "VoucherNo": 3220,
+      "VoucherType": "OutgoingInvoice"
+    },
+    {
       "Balance": 0.0,
       "BalanceLastChangedDateTimeOffset": "2026-07-16T13:47:07.5706052Z",
       "BrandingThemeCode": "1",
@@ -31172,7 +31296,7 @@
       "InvoiceNo": 10845,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.0672937Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.0424383Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -36504,7 +36628,7 @@
       "InvoiceNo": 10484,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1834659Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.1680586Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -38240,7 +38364,7 @@
       "InvoiceNo": 10682,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1035164Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.0953425Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -38674,7 +38798,7 @@
       "InvoiceNo": 10856,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.0668328Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.2423198Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -39542,7 +39666,7 @@
       "InvoiceNo": 10567,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1534306Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.1902972Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -39976,7 +40100,7 @@
       "InvoiceNo": 10566,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1622338Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.1662153Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -40410,7 +40534,7 @@
       "InvoiceNo": 10409,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:22.1862642Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:18.1346379Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -46387,6 +46511,68 @@
     },
     {
       "Balance": 0.0,
+      "BalanceLastChangedDateTimeOffset": "2026-12-22T12:45:50.9429941Z",
+      "BrandingThemeCode": "1",
+      "BrandingThemeId": 8912895,
+      "Cid": "10130109043",
+      "ContractNo": null,
+      "CreatedDateTimeOffset": "2026-12-22T12:45:43.5988750Z",
+      "CurrencyCode": "NOK",
+      "CurrencyExchangeRate": 1.0,
+      "CustomerId": 196553238,
+      "CustomerNo": 10130,
+      "CustomerReference": "Stian Fintland Skaug",
+      "CustomerReferenceContactPersonId": 116450554,
+      "CustomMatchingReference": null,
+      "DeliveryAddress1": "Riddervolds gate 5B",
+      "DeliveryAddress2": null,
+      "DeliveryAddressCity": "Oslo",
+      "DeliveryAddressCountryCode": "NO",
+      "DeliveryAddressZipCode": "0258",
+      "DeliveryDate": "2026-11-03",
+      "DeliveryTerm": null,
+      "DeliveryTermId": null,
+      "DepartmentCode": null,
+      "DepartmentId": null,
+      "Dim1Code": null,
+      "Dim1Id": null,
+      "Dim2Code": null,
+      "Dim2Id": null,
+      "Dim3Code": null,
+      "Dim3Id": null,
+      "DueDate": "2027-01-05",
+      "ExternalImportReference": null,
+      "Id": "8ad9db69-7bd7-4085-a447-9c96bb297772",
+      "ImportedOrderNo": null,
+      "InvoiceDeliveryType": "EHF",
+      "InvoiceNo": 10904,
+      "IsCreatedByCurrentIntegration": false,
+      "IsReversed": false,
+      "LastChangedDateTimeOffset": "2026-12-22T12:45:51.7607918Z",
+      "LocationCode": null,
+      "LocationId": null,
+      "MatchId": 270935260,
+      "NetAmount": -6375.0,
+      "NetPostedAmount": -6375.0,
+      "OrderDate": "2026-12-22",
+      "OrderNo": 933,
+      "PaymentTerm": 14,
+      "PaymentTermId": 23799193,
+      "ProjectCode": null,
+      "ProjectId": null,
+      "PurchaseOrderReference": null,
+      "RelatedInvoiceNo": 10860,
+      "SellersReferenceEmployeeId": 154076063,
+      "SellersReferenceEmployeeNo": 2,
+      "SentDateTimeOffset": "2026-12-22T12:45:48.2371124Z",
+      "TotalAmount": -7968.75,
+      "TotalPostedAmount": -7968.75,
+      "VoucherDate": "2026-12-22",
+      "VoucherNo": 3218,
+      "VoucherType": "OutgoingCreditNote"
+    },
+    {
+      "Balance": 0.0,
       "BalanceLastChangedDateTimeOffset": "2026-11-04T12:22:57.8697866Z",
       "BrandingThemeCode": "1",
       "BrandingThemeId": 8912895,
@@ -48904,7 +49090,7 @@
       "InvoiceNo": 10382,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.4217137Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:27.6313368Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -50702,7 +50888,7 @@
       "InvoiceNo": 10622,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.3845488Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:27.6962454Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -51880,7 +52066,7 @@
       "InvoiceNo": 10624,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.4184196Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:27.6863514Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -52996,7 +53182,7 @@
       "InvoiceNo": 10314,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.4841077Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:27.8498862Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -53616,7 +53802,7 @@
       "InvoiceNo": 10562,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.4463789Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:27.9808541Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -55662,7 +55848,7 @@
       "InvoiceNo": 10589,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.4279620Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:28.0247466Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -55910,7 +56096,7 @@
       "InvoiceNo": 10881,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-13T04:07:50.5776855Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:05.2074612Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -60188,7 +60374,7 @@
       "InvoiceNo": 10520,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.4590197Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:27.9708092Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -60746,7 +60932,7 @@
       "InvoiceNo": 10835,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.3783453Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:27.9771801Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -61056,7 +61242,7 @@
       "InvoiceNo": 10416,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:32.4928335Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:28.0898598Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -63536,7 +63722,7 @@
       "InvoiceNo": 10487,
       "IsCreatedByCurrentIntegration": false,
       "IsReversed": false,
-      "LastChangedDateTimeOffset": "2026-12-19T05:16:42.6529790Z",
+      "LastChangedDateTimeOffset": "2026-12-23T05:16:28.0810912Z",
       "LocationCode": null,
       "LocationId": null,
       "MatchId": null,
@@ -66118,6 +66304,7 @@
     "SILDRE AS": 5000,
     "Aurskog Bygg & Renhold AS": 1950,
     "SVENN AS": 20000,
+    "GROSSMAN AS": 3000,
     "KPE Talent As": 7500,
     "Evolve Communication AS": 7500,
     "IE Forvaltning AS": 5000,
@@ -66142,7 +66329,6 @@
     "Personal Team Bodø AS (Jobzone Bodø)": 5000,
     "FORTYTWO TECHNOLOGIES AS": 2000,
     "GODIK AS": 2000,
-    "GROSSMAN AS": 3000,
     "Nora Marketing AS": 3000,
     "Hankø Hotell & SPA AS": 5000,
     "ABSEC AS": 5000,
@@ -66153,9 +66339,10 @@
     "Jobzone Trondheim": 15000,
     "Polyfemos AS": 5000,
     "Naprapatkontoret AS": 6375,
-    "Andiamo Sports AS": 5000,
+    "ANDIAMO SPORTS AS": 5000,
     "SERVICEALLIANSEN NORGE AS": 20000,
     "Semway Norge AS": 5001,
+    "Rolvsøy Metallindustri AS": 3667,
     "Konversai AS": 10500,
     "Ownersroom AS": 1950,
     "PREIKESTOLEN BASECAMP": 7500,
@@ -66184,7 +66371,7 @@
       "sisteBeloep": 25000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 9,
-      "dagsSiden": 25
+      "dagsSiden": 26
     },
     "TCT Norge AS": {
       "mrr": 4990,
@@ -66192,7 +66379,7 @@
       "sisteBeloep": 4990,
       "sisteFaktura": "2026-12-01",
       "antallFakturaer": 24,
-      "dagsSiden": 21
+      "dagsSiden": 22
     },
     "AVONOVA SOLUTIONS AS": {
       "mrr": 3000,
@@ -66200,7 +66387,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 11,
-      "dagsSiden": 3
+      "dagsSiden": 4
     },
     "Nki Kompetanse AS": {
       "mrr": 20000,
@@ -66208,7 +66395,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-24",
       "antallFakturaer": 11,
-      "dagsSiden": 28
+      "dagsSiden": 29
     },
     "FORENOM AS": {
       "mrr": 20000,
@@ -66216,7 +66403,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-26",
       "antallFakturaer": 14,
-      "dagsSiden": 26
+      "dagsSiden": 27
     },
     "Arribatec Cloud AS": {
       "mrr": 5000,
@@ -66224,7 +66411,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-22",
       "antallFakturaer": 3,
-      "dagsSiden": 30
+      "dagsSiden": 31
     },
     "My Profil AS": {
       "mrr": 2000,
@@ -66232,7 +66419,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 16,
-      "dagsSiden": 3
+      "dagsSiden": 4
     },
     "Idkollen i Sverige AB": {
       "mrr": 2000,
@@ -66240,7 +66427,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 10,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "Jobzone Larvik": {
       "mrr": 5000,
@@ -66248,7 +66435,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-05",
       "antallFakturaer": 4,
-      "dagsSiden": 17
+      "dagsSiden": 18
     },
     "Føyen Digital AS": {
       "mrr": 1990,
@@ -66256,7 +66443,7 @@
       "sisteBeloep": 1990,
       "sisteFaktura": "2026-12-03",
       "antallFakturaer": 22,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
     "Caspeco Norge AS": {
       "mrr": 5000,
@@ -66264,7 +66451,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-01",
       "antallFakturaer": 6,
-      "dagsSiden": 21
+      "dagsSiden": 22
     },
     "PILAR PERSONELL AS": {
       "mrr": 5000,
@@ -66272,7 +66459,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-11",
       "antallFakturaer": 10,
-      "dagsSiden": 11
+      "dagsSiden": 12
     },
     "SILDRE AS": {
       "mrr": 5000,
@@ -66280,7 +66467,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-04",
       "antallFakturaer": 13,
-      "dagsSiden": 18
+      "dagsSiden": 19
     },
     "Aurskog Bygg & Renhold AS": {
       "mrr": 1950,
@@ -66288,7 +66475,7 @@
       "sisteBeloep": 1950,
       "sisteFaktura": "2026-12-06",
       "antallFakturaer": 14,
-      "dagsSiden": 16
+      "dagsSiden": 17
     },
     "SVENN AS": {
       "mrr": 20000,
@@ -66296,7 +66483,15 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 12,
-      "dagsSiden": 22
+      "dagsSiden": 23
+    },
+    "GROSSMAN AS": {
+      "mrr": 3000,
+      "frekvens": "monthly",
+      "sisteBeloep": 3000,
+      "sisteFaktura": "2026-12-23",
+      "antallFakturaer": 11,
+      "dagsSiden": 0
     },
     "KPE Talent As": {
       "mrr": 7500,
@@ -66304,7 +66499,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 27,
-      "dagsSiden": 3
+      "dagsSiden": 4
     },
     "Evolve Communication AS": {
       "mrr": 7500,
@@ -66312,7 +66507,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-09",
       "antallFakturaer": 2,
-      "dagsSiden": 13
+      "dagsSiden": 14
     },
     "IE Forvaltning AS": {
       "mrr": 5000,
@@ -66320,7 +66515,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 8,
-      "dagsSiden": 25
+      "dagsSiden": 26
     },
     "Lås1 Sikkerhet AS": {
       "mrr": 2000,
@@ -66328,7 +66523,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-12",
       "antallFakturaer": 10,
-      "dagsSiden": 10
+      "dagsSiden": 11
     },
     "Aimz AS": {
       "mrr": 3000,
@@ -66336,7 +66531,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-12-20",
       "antallFakturaer": 8,
-      "dagsSiden": 2
+      "dagsSiden": 3
     },
     "Zinatra AS": {
       "mrr": 3000,
@@ -66344,7 +66539,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-12-08",
       "antallFakturaer": 8,
-      "dagsSiden": 14
+      "dagsSiden": 15
     },
     "Glåmdal Personal Partner AS": {
       "mrr": 5000,
@@ -66352,7 +66547,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-07",
       "antallFakturaer": 15,
-      "dagsSiden": 15
+      "dagsSiden": 16
     },
     "Neurostrike AS": {
       "mrr": 5000,
@@ -66360,7 +66555,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 2,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "Rupanicom AS": {
       "mrr": 2000,
@@ -66368,7 +66563,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 11,
-      "dagsSiden": 5
+      "dagsSiden": 6
     },
     "Workmove Group AS": {
       "mrr": 1003,
@@ -66376,7 +66571,7 @@
       "sisteBeloep": 3010,
       "sisteFaktura": "2026-10-19",
       "antallFakturaer": 6,
-      "dagsSiden": 64
+      "dagsSiden": 65
     },
     "Nova Spektrum AS": {
       "mrr": 20000,
@@ -66384,7 +66579,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-22",
       "antallFakturaer": 10,
-      "dagsSiden": 0
+      "dagsSiden": 1
     },
     "Trodal AS": {
       "mrr": 3000,
@@ -66392,7 +66587,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-11-26",
       "antallFakturaer": 8,
-      "dagsSiden": 26
+      "dagsSiden": 27
     },
     "Thermax AS": {
       "mrr": 20000,
@@ -66400,7 +66595,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-07",
       "antallFakturaer": 3,
-      "dagsSiden": 15
+      "dagsSiden": 16
     },
     "Sperton Norway AS": {
       "mrr": 7000,
@@ -66408,7 +66603,7 @@
       "sisteBeloep": 7000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 8,
-      "dagsSiden": 25
+      "dagsSiden": 26
     },
     "Holmen Hockey": {
       "mrr": 3500,
@@ -66416,7 +66611,7 @@
       "sisteBeloep": 3500,
       "sisteFaktura": "2026-11-28",
       "antallFakturaer": 8,
-      "dagsSiden": 24
+      "dagsSiden": 25
     },
     "VERJI TECH AS": {
       "mrr": 5000,
@@ -66424,7 +66619,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-13",
       "antallFakturaer": 8,
-      "dagsSiden": 9
+      "dagsSiden": 10
     },
     "Hesby Kompetanse AS": {
       "mrr": 8000,
@@ -66432,7 +66627,7 @@
       "sisteBeloep": 8000,
       "sisteFaktura": "2026-12-21",
       "antallFakturaer": 4,
-      "dagsSiden": 1
+      "dagsSiden": 2
     },
     "Mobit Norge AS": {
       "mrr": 18000,
@@ -66440,7 +66635,7 @@
       "sisteBeloep": 18000,
       "sisteFaktura": "2026-11-22",
       "antallFakturaer": 3,
-      "dagsSiden": 30
+      "dagsSiden": 31
     },
     "Skilt & Reklame, UTD": {
       "mrr": 5000,
@@ -66448,7 +66643,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 4,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "PROPOS AS": {
       "mrr": 3000,
@@ -66456,7 +66651,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-10-27",
       "antallFakturaer": 11,
-      "dagsSiden": 56
+      "dagsSiden": 57
     },
     "Nimbus Innregulering AS": {
       "mrr": 4500,
@@ -66464,7 +66659,7 @@
       "sisteBeloep": 4500,
       "sisteFaktura": "2026-12-06",
       "antallFakturaer": 3,
-      "dagsSiden": 16
+      "dagsSiden": 17
     },
     "Personal Team Bodø AS (Jobzone Bodø)": {
       "mrr": 5000,
@@ -66472,7 +66667,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-16",
       "antallFakturaer": 2,
-      "dagsSiden": 6
+      "dagsSiden": 7
     },
     "FORTYTWO TECHNOLOGIES AS": {
       "mrr": 2000,
@@ -66480,7 +66675,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-11-25",
       "antallFakturaer": 10,
-      "dagsSiden": 27
+      "dagsSiden": 28
     },
     "GODIK AS": {
       "mrr": 2000,
@@ -66488,15 +66683,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-13",
       "antallFakturaer": 14,
-      "dagsSiden": 9
-    },
-    "GROSSMAN AS": {
-      "mrr": 3000,
-      "frekvens": "monthly",
-      "sisteBeloep": 3000,
-      "sisteFaktura": "2026-11-23",
-      "antallFakturaer": 10,
-      "dagsSiden": 29
+      "dagsSiden": 10
     },
     "Nora Marketing AS": {
       "mrr": 3000,
@@ -66504,7 +66691,7 @@
       "sisteBeloep": 3000,
       "sisteFaktura": "2026-12-16",
       "antallFakturaer": 9,
-      "dagsSiden": 6
+      "dagsSiden": 7
     },
     "Hankø Hotell & SPA AS": {
       "mrr": 5000,
@@ -66512,7 +66699,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-12",
       "antallFakturaer": 2,
-      "dagsSiden": 10
+      "dagsSiden": 11
     },
     "ABSEC AS": {
       "mrr": 5000,
@@ -66520,7 +66707,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 10,
-      "dagsSiden": 3
+      "dagsSiden": 4
     },
     "Nell Renhold AS": {
       "mrr": 2100,
@@ -66528,7 +66715,7 @@
       "sisteBeloep": 2100,
       "sisteFaktura": "2026-12-21",
       "antallFakturaer": 14,
-      "dagsSiden": 1
+      "dagsSiden": 2
     },
     "SCALIGN AS": {
       "mrr": 2170,
@@ -66536,7 +66723,7 @@
       "sisteBeloep": 2170,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 9,
-      "dagsSiden": 5
+      "dagsSiden": 6
     },
     "APCOA NORWAY AS": {
       "mrr": 5000,
@@ -66544,7 +66731,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-27",
       "antallFakturaer": 4,
-      "dagsSiden": 25
+      "dagsSiden": 26
     },
     "Gasta Design & Kommunikasjon AS": {
       "mrr": 7500,
@@ -66552,7 +66739,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-03",
       "antallFakturaer": 2,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
     "Jobzone Trondheim": {
       "mrr": 15000,
@@ -66560,7 +66747,7 @@
       "sisteBeloep": 15000,
       "sisteFaktura": "2026-12-15",
       "antallFakturaer": 4,
-      "dagsSiden": 7
+      "dagsSiden": 8
     },
     "Polyfemos AS": {
       "mrr": 5000,
@@ -66568,7 +66755,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-01",
       "antallFakturaer": 6,
-      "dagsSiden": 21
+      "dagsSiden": 22
     },
     "Naprapatkontoret AS": {
       "mrr": 6375,
@@ -66576,15 +66763,15 @@
       "sisteBeloep": 6375,
       "sisteFaktura": "2026-12-03",
       "antallFakturaer": 2,
-      "dagsSiden": 19
+      "dagsSiden": 20
     },
-    "Andiamo Sports AS": {
+    "ANDIAMO SPORTS AS": {
       "mrr": 5000,
       "frekvens": "monthly",
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-26",
       "antallFakturaer": 4,
-      "dagsSiden": 26
+      "dagsSiden": 27
     },
     "SERVICEALLIANSEN NORGE AS": {
       "mrr": 20000,
@@ -66592,7 +66779,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 2,
-      "dagsSiden": 5
+      "dagsSiden": 6
     },
     "Semway Norge AS": {
       "mrr": 5001,
@@ -66600,7 +66787,15 @@
       "sisteBeloep": 5001,
       "sisteFaktura": "2026-10-31",
       "antallFakturaer": 6,
-      "dagsSiden": 52
+      "dagsSiden": 53
+    },
+    "Rolvsøy Metallindustri AS": {
+      "mrr": 3667,
+      "frekvens": "quarterly",
+      "sisteBeloep": 11000,
+      "sisteFaktura": "2026-12-23",
+      "antallFakturaer": 2,
+      "dagsSiden": 0
     },
     "Konversai AS": {
       "mrr": 10500,
@@ -66608,7 +66803,7 @@
       "sisteBeloep": 10500,
       "sisteFaktura": "2026-11-24",
       "antallFakturaer": 3,
-      "dagsSiden": 28
+      "dagsSiden": 29
     },
     "Ownersroom AS": {
       "mrr": 1950,
@@ -66616,7 +66811,7 @@
       "sisteBeloep": 23400,
       "sisteFaktura": "2026-01-21",
       "antallFakturaer": 2,
-      "dagsSiden": 335
+      "dagsSiden": 336
     },
     "PREIKESTOLEN BASECAMP": {
       "mrr": 7500,
@@ -66624,7 +66819,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-04",
       "antallFakturaer": 2,
-      "dagsSiden": 18
+      "dagsSiden": 19
     },
     "Quantified Strategies AS": {
       "mrr": 5000,
@@ -66632,7 +66827,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-21",
       "antallFakturaer": 4,
-      "dagsSiden": 1
+      "dagsSiden": 2
     },
     "Stella IT AS": {
       "mrr": 4000,
@@ -66640,7 +66835,7 @@
       "sisteBeloep": 4000,
       "sisteFaktura": "2026-12-11",
       "antallFakturaer": 8,
-      "dagsSiden": 11
+      "dagsSiden": 12
     },
     "Braathen & Partners AS": {
       "mrr": 7500,
@@ -66648,7 +66843,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-10",
       "antallFakturaer": 2,
-      "dagsSiden": 12
+      "dagsSiden": 13
     },
     "Kingo Ai AS": {
       "mrr": 7500,
@@ -66656,7 +66851,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-13",
       "antallFakturaer": 2,
-      "dagsSiden": 9
+      "dagsSiden": 10
     },
     "Mesh Oslo AS": {
       "mrr": 5000,
@@ -66664,7 +66859,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-11-28",
       "antallFakturaer": 4,
-      "dagsSiden": 24
+      "dagsSiden": 25
     },
     "ASVO-Kongsberg AS": {
       "mrr": 5000,
@@ -66672,7 +66867,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-10",
       "antallFakturaer": 4,
-      "dagsSiden": 12
+      "dagsSiden": 13
     },
     "Nimbus Direct AS": {
       "mrr": 8000,
@@ -66680,7 +66875,7 @@
       "sisteBeloep": 8000,
       "sisteFaktura": "2026-10-29",
       "antallFakturaer": 7,
-      "dagsSiden": 54
+      "dagsSiden": 55
     },
     "Oda Norway AS": {
       "mrr": 20000,
@@ -66688,7 +66883,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-12-18",
       "antallFakturaer": 1,
-      "dagsSiden": 4
+      "dagsSiden": 5
     },
     "COHERENT AS": {
       "mrr": 6375,
@@ -66696,7 +66891,7 @@
       "sisteBeloep": 6375,
       "sisteFaktura": "2026-12-19",
       "antallFakturaer": 3,
-      "dagsSiden": 3
+      "dagsSiden": 4
     },
     "Rogaland Bemanning AS (Jobzone Stavanger)": {
       "mrr": 5000,
@@ -66704,7 +66899,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-18",
       "antallFakturaer": 1,
-      "dagsSiden": 4
+      "dagsSiden": 5
     },
     "Coretrek AS": {
       "mrr": 5000,
@@ -66712,7 +66907,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-11-30",
       "antallFakturaer": 9,
-      "dagsSiden": 22
+      "dagsSiden": 23
     },
     "Totalweb AS": {
       "mrr": 2000,
@@ -66720,7 +66915,7 @@
       "sisteBeloep": 2000,
       "sisteFaktura": "2026-12-22",
       "antallFakturaer": 1,
-      "dagsSiden": 0
+      "dagsSiden": 1
     },
     "Kitch'n AS": {
       "mrr": 7500,
@@ -66728,7 +66923,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-12-14",
       "antallFakturaer": 3,
-      "dagsSiden": 8
+      "dagsSiden": 9
     },
     "Servicealliansen AS": {
       "mrr": 20000,
@@ -66736,7 +66931,7 @@
       "sisteBeloep": 20000,
       "sisteFaktura": "2026-11-17",
       "antallFakturaer": 1,
-      "dagsSiden": 35
+      "dagsSiden": 36
     },
     "BEDRE RESULTATER AS": {
       "mrr": 5000,
@@ -66744,7 +66939,7 @@
       "sisteBeloep": 5000,
       "sisteFaktura": "2026-12-17",
       "antallFakturaer": 4,
-      "dagsSiden": 5
+      "dagsSiden": 6
     },
     "Aprila Bank ASA": {
       "mrr": 15000,
@@ -66752,7 +66947,7 @@
       "sisteBeloep": 15000,
       "sisteFaktura": "2026-11-25",
       "antallFakturaer": 1,
-      "dagsSiden": 27
+      "dagsSiden": 28
     },
     "Aviga AS": {
       "mrr": 7500,
@@ -66760,7 +66955,7 @@
       "sisteBeloep": 7500,
       "sisteFaktura": "2026-11-12",
       "antallFakturaer": 1,
-      "dagsSiden": 40
+      "dagsSiden": 41
     }
   },
   "gjentagendeOrdre": [
